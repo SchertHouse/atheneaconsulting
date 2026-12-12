@@ -3,7 +3,7 @@ import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 
 const ASSETS = {
   logo: 'https://atheneaconsulting.com/wp-content/uploads/2025/12/logo.png',
-  hero: 'https://atheneaconsulting.com/wp-content/uploads/2023/08/main-home-img-2-new.png',
+  hero: 'https://atheneaconsulting.com/wp-content/uploads/2025/12/slider_.jpg',
   thinking: 'https://atheneaconsulting.com/wp-content/uploads/2025/12/nuestra-forma-de-pensar-1.jpg',
   what: 'https://atheneaconsulting.com/wp-content/uploads/2025/12/que-hacemos-1.jpg',
   how: 'https://atheneaconsulting.com/wp-content/uploads/2025/12/como-acompanamos-1.jpg',
